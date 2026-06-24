@@ -20,8 +20,8 @@ from selenium.webdriver.support import expected_conditions as EC
 URL_LOGIN = "https://app.draservsul.com.br/auth/login"
 URL_COLABORADOR = "https://app.draservsul.com.br/operacional/colaborador/listar"
 
-USER = "Franciele"
-PASSWORD = "021192"
+USER = ""
+PASSWORD = ""
 
 LINK_PLANILHA = "https://docs.google.com/spreadsheets/d/1_LJ8wKa6zJKe9uSFAhbHFVTJDIwNHyagRb0rhj8aGE0/edit?usp=sharing"
 ARQUIVO_JSON = "atestados-fb-.json"
